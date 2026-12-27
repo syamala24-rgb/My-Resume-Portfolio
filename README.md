@@ -1,4 +1,5 @@
 👩‍💻 **SYAMALA SIVALA**
+
 **Electronics & Communication Engineering | 2027 Batch**
 
 📧 **PROFESSIONAL SUMMARY**
